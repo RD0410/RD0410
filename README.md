@@ -45,9 +45,7 @@ Built a retrospective audit of a **third-party** pre-election forecast against u
 | Analysis | Segmentation, KPI definition, scenario analysis, calibration and scoring metrics |
 | Quality and documentation | Automated tests, reproducible snapshots, source attribution, analytical limitations |
 
-## More work
 
-Two additional independently developed projects are in progress. I'll add them here after they are completed and documented.
 
 ---
 
